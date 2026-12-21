@@ -1,0 +1,17 @@
+# A firts workflow
+name: My first workflow
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+# First_job
+jobs:
+  first_job:
+    name: Moje pierwsze zadanie
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pozdrów użytkownika
+        run: echo "Witaj from ${{github.actor}}."
+        shell: bash
+  
